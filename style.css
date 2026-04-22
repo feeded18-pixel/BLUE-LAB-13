@@ -1,0 +1,93 @@
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* MOBILE FIRST STYLE */
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+  padding: 10px;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 20px;
+  background: #333;
+  color: white;
+}
+
+/* NAV */
+nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+nav a {
+  text-decoration: none;
+  padding: 10px;
+  background: #eee;
+  text-align: center;
+  border-radius: 5px;
+}
+
+/* GRID */
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+/* CARDS */
+.card {
+  background: lightblue;
+  padding: 20px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 20px;
+  background: #333;
+  color: white;
+}
+
+
+/* TABLET */
+@media (min-width: 768px) {
+
+  nav {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .grid-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  body {
+    font-size: 1.1rem;
+  }
+}
+
+/* DESKTOP */
+@media (min-width: 1024px) {
+
+  .grid-container {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  body {
+    font-size: 1.2rem;
+  }
+}
